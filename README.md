@@ -40,7 +40,14 @@ Sales analysis of the AdventureWorks dataset, solving the same set of business q
 | AdventureWorks final.twbx | Tableau workbook |
 
 ## Screenshots
-(Add dashboard images here)
+### Power BI Dashboard
+![Power BI Dashboard](powerbi_dashboard.jpeg)
+
+### Tableau Dashboard
+![Tableau Dashboard](tableau_dashboard.png)
+
+### Excel Dashboard
+![Excel Dashboard](Excel_dashboard.png)
 
 ## Author
 **Nikhil Kumar G**
